@@ -1,15 +1,26 @@
 # Security Policy
 
+## Supported Versions
+
+| Version | Supported |
+| :--- | :---: |
+| `0.1.x` (current) | Yes |
+| `< 0.1.0` | No |
+
 ## Scope
 
 `viewport18-gate` is a local, deterministic developer CLI utility that inspects HTML layout geometry and browser console/network events using headless Chromium via Playwright.
 
 - It runs strictly locally and does **not** transmit telemetry, analytics, or user data.
 - It processes **no** PII, credentials, authentication tokens, or payment data.
-- It is provided **AS-IS** as a non-commercial personal research utility with **No SLA** and **No Support Guarantees**.
+- It is provided **AS-IS** as a non-commercial personal research utility.
 
 ## Reporting a Vulnerability
 
-If you discover a security bug in `viewport18-gate` itself (for example, in local static server path handling, URL validation, or output path sanitization), please open a minimal reproducible report via the repository's issue tracker without including sensitive third-party URLs or private data.
+Please report suspected security vulnerabilities privately via [GitHub Security Advisories](https://github.com/shady-ismail/viewport18-gate/security/advisories/new) rather than opening a public issue.
 
-Because this is a maintenance-only personal utility, triage and patches are strictly best-effort with no response-time SLA.
+## Disclosure Policy & Response Process
+
+- **Acknowledgment:** Private vulnerability reports are acknowledged within 7 days on a best-effort basis.
+- **Coordinated Disclosure:** Please allow up to 90 days for remediation and release of a patched version before public disclosure.
+- **Safe Harbor:** Good-faith security research following this coordinated disclosure policy is welcomed.
