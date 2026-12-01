@@ -7,10 +7,17 @@ authors:
     family-names: "Ismail"
     orcid: "https://orcid.org/0009-0005-3920-2333"
 repository-code: "https://github.com/shady-ismail/viewport18-gate"
-url: "https://github.com/shady-ismail/viewport18-gate"
+url: "https://codeberg.org/shady-ismail/viewport18-gate"
 version: "0.1.0"
 date-released: "2026-11-22"
 license: Apache-2.0
+identifiers:
+  - type: url
+    value: "https://codeberg.org/shady-ismail/viewport18-gate"
+    description: "Independent EU nonprofit Codeberg mirror"
+  - type: url
+    value: "https://keyoxide.org/E3ABE2229F8D5F79FE4BACF59C0014424ADA2A68"
+    description: "Author OpenPGP Keyoxide decentralized identity proof"
 keywords:
   - responsive-design
   - layout-verification

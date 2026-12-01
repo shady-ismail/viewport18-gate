@@ -1,0 +1,33 @@
+{
+  "title": "viewport18-gate: Deterministic 18-Width Responsive Layout, DOM Containment, and Zero-Egress Verification CLI",
+  "upload_type": "software",
+  "description": "Apache-2.0 deterministic 18-width responsive layout, RTL/Shadow-DOM containment, and zero-egress network verification CLI for reproducible web-interface auditing.",
+  "creators": [
+    {
+      "name": "Ismail, Shady Fouad Saber",
+      "affiliation": "Independent Researcher",
+      "orcid": "0009-0005-3920-2333"
+    }
+  ],
+  "license": "Apache-2.0",
+  "keywords": [
+    "responsive design",
+    "layout verification",
+    "dom containment",
+    "playwright",
+    "software testing",
+    "zero-egress verification"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/shady-ismail/viewport18-gate",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://codeberg.org/shady-ismail/viewport18-gate",
+      "relation": "isIdenticalTo",
+      "scheme": "url"
+    }
+  ]
+}
