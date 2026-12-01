@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+title: "viewport18-gate: Deterministic 18-Width Responsive Layout, DOM Containment, and Zero-Egress Verification CLI"
+message: "If you use viewport18-gate in your verification workflow, please cite it using this metadata."
+type: software
+authors:
+  - given-names: "Shady Fouad Saber"
+    family-names: "Ismail"
+    orcid: "https://orcid.org/0009-0005-3920-2333"
+repository-code: "https://github.com/shady-ismail/viewport18-gate"
+url: "https://github.com/shady-ismail/viewport18-gate"
+version: "0.1.0"
+date-released: "2026-11-22"
+license: Apache-2.0
+keywords:
+  - responsive-design
+  - layout-verification
+  - dom-containment
+  - playwright
+  - software-testing

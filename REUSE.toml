@@ -1,0 +1,10 @@
+version = 1
+SPDX-PackageName = "viewport18-gate"
+SPDX-PackageSupplier = "Shady Ismail <62352623+shady-ismail@users.noreply.github.com>"
+SPDX-PackageDownloadLocation = "https://github.com/shady-ismail/viewport18-gate"
+
+[[annotations]]
+path = "**"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Shady Ismail"
+SPDX-License-Identifier = "Apache-2.0"
