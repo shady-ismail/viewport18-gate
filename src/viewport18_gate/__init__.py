@@ -14,7 +14,7 @@ from .audit import (
 from .browser import find_chromium_exec, start_local_server, validate_http_target
 from .viewports import SHOT_VIEWPORTS, VIEWPORT_SPECS, VIEWPORTS, ViewportSpec
 
-__version__ = "0.1.0"
+__version__ = "0.1.1"
 
 __all__ = [
     "DEFAULT_CONTAINER_SELECTORS",

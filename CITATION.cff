@@ -8,8 +8,8 @@ authors:
     orcid: "https://orcid.org/0009-0005-3920-2333"
 repository-code: "https://github.com/shady-ismail/viewport18-gate"
 url: "https://codeberg.org/shady-ismail/viewport18-gate"
-version: "0.1.0"
-date-released: "2026-11-22"
+version: "0.1.1"
+date-released: "2026-12-01"
 license: Apache-2.0
 identifiers:
   - type: url
