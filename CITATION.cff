@@ -8,10 +8,17 @@ authors:
     orcid: "https://orcid.org/0009-0005-3920-2333"
 repository-code: "https://github.com/shady-ismail/viewport18-gate"
 url: "https://codeberg.org/shady-ismail/viewport18-gate"
+doi: "10.5281/zenodo.24724798"
 version: "0.1.1"
 date-released: "2026-12-01"
 license: Apache-2.0
 identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24724798"
+    description: "Zenodo Concept DOI (always resolves to latest version)"
+  - type: doi
+    value: "10.5281/zenodo.24724799"
+    description: "Zenodo Version DOI for v0.1.1"
   - type: url
     value: "https://codeberg.org/shady-ismail/viewport18-gate"
     description: "Independent EU nonprofit Codeberg mirror"
