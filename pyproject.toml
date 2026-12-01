@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "viewport18-gate"
-version = "0.1.0"
+version = "0.1.1"
 description = "Deterministic 18-width responsive layout, DOM containment, and zero-egress verification CLI powered by Playwright."
 readme = "README.md"
 requires-python = ">=3.10"
