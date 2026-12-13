@@ -266,3 +266,25 @@ def test_selector_sanitization_and_junit_xml() -> None:
     assert root.attrib["failures"] == "1"
     encoded = json.dumps(report)
     assert len(json.loads(encoded)["devices"]) == 18
+
+
+def test_audit_module_imports_without_playwright() -> None:
+    repo_src = str(Path(__file__).resolve().parents[1] / "src")
+    code = (
+        "import sys; "
+        "sys.modules['playwright'] = None; "
+        "sys.modules['playwright.sync_api'] = None; "
+        "from viewport18_gate.audit import is_external_request, sanitize_selector_slug; "
+        "from viewport18_gate.browser import validate_http_target; "
+        "assert sanitize_selector_slug('.hero-card') == 'hero-card'; "
+        "assert is_external_request('https://evil.example/x.js', 'http://127.0.0.1:8000')"
+    )
+    env = {**os.environ, "PYTHONPATH": repo_src}
+    proc = subprocess.run(
+        [sys.executable, "-c", code],
+        env=env,
+        capture_output=True,
+        text=True,
+        check=False,
+    )
+    assert proc.returncode == 0, proc.stderr

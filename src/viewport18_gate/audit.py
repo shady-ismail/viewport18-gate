@@ -10,10 +10,6 @@ from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Any
 
-from playwright.sync_api import Error as PlaywrightError
-from playwright.sync_api import TimeoutError as PlaywrightTimeoutError
-from playwright.sync_api import sync_playwright
-
 from .browser import find_chromium_exec, start_local_server, validate_http_target
 from .viewports import SHOT_VIEWPORTS, VIEWPORTS
 
@@ -283,6 +279,10 @@ def format_junit_xml(report: dict[str, Any]) -> str:
 def run_gate(config: GateConfig) -> dict[str, Any]:
     """Execute the full 18-viewport audit and write JSON + JPEG artifacts to ``config.out_dir``."""
     out_dir = validate_out_dir(config.out_dir)
+
+    from playwright.sync_api import Error as PlaywrightError
+    from playwright.sync_api import TimeoutError as PlaywrightTimeoutError
+    from playwright.sync_api import sync_playwright
 
     target = config.target
     if "\x00" in target:
